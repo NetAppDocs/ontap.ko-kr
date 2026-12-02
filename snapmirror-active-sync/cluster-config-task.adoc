@@ -2,7 +2,7 @@
 sidebar: sidebar 
 permalink: snapmirror-active-sync/cluster-config-task.html 
 keywords: SM-BC, SMBC, cluster, peering, ONTAP, Mediator, ONTAP Cloud Mediator, initialize, snapmirror active sync 
-summary: SnapMirror Active Sync와 함께 ONTAP Mediator 또는 ONTAP Cloud Mediator를 사용하는 경우 먼저 클러스터가 올바르게 구성되었는지 확인해야 합니다. 
+summary: SnapMirror 활성 동기화를 위해 ONTAP Mediator 또는 ONTAP Cloud Mediator를 설정하기 전에 피어링된 ONTAP 클러스터, SVM, LUN 및 LIF를 구성하십시오. 
 ---
 = SnapMirror 활성 동기화를 위한 ONTAP 클러스터 구성
 :hardbreaks:
@@ -35,9 +35,9 @@ link:../smb-config/create-svms-data-access-task.html["SVM 생성"]
 +
 link:../peering/create-intercluster-svm-peer-relationship-93-later-task.html["SVM 피어링 관계 생성"]
 
-. 볼륨은 LUN에 대해 존재합니다.
+. SAN 구성을 위한 LUN이 존재합니다.
 +
-link:../smb-config/create-volume-task.html["볼륨을 생성하는 중입니다"]
+link:../san-admin/provision-storage.html["SAN 스토리지 용량 할당"]
 
 . SAN 구성을 위한 SAN LIF(FC 또는 iSCSI 중 해당하는 것)가 두 클러스터의 각 노드에 최소 하나 이상 생성되거나, 보조 클러스터로 복제하기 위한 NAS LIF(NFS 또는 SMB 중 해당하는 것)가 기본 클러스터의 각 노드에 최소 하나 이상 생성되어야 합니다.
 +
@@ -56,5 +56,5 @@ link:../smb-config/index.html["SMB 구성에 대해 알아보기"]
 +
 link:../san-admin/provision-storage.html["LUN을 생성하고 igroup을 매핑합니다"]
 
-. 애플리케이션 호스트를 다시 스캔하여 새로운 LUN 또는 볼륨이 있는지 확인합니다.
+. 애플리케이션 호스트를 다시 스캔하여 새로운 LUN 또는 볼륨을 탐색합니다.
 

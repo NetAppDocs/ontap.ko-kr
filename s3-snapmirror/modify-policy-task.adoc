@@ -2,7 +2,7 @@
 sidebar: sidebar 
 permalink: s3-snapmirror/modify-policy-task.html 
 keywords: modify a mirror policy, snapmirror s3, snapmirror s3 policy, modify snapmirror s3 policy, change snapmirror policy, edit snapmirror policy, 
-summary: RPO 및 스로틀 값을 조정하려는 경우 S3 SnapMirror 정책을 수정할 수 있습니다. 
+summary: System Manager 또는 CLI를 사용하여 ONTAP SnapMirror S3 정책을 수정하여 복구 시점 목표 및 스로틀 값을 조정합니다. 
 ---
 = ONTAP SnapMirror S3 정책을 수정합니다
 :allow-uri-read: 
@@ -11,14 +11,14 @@ summary: RPO 및 스로틀 값을 조정하려는 경우 S3 SnapMirror 정책을
 
 
 [role="lead"]
-RPO 및 스로틀 값을 조정하려는 경우 S3 SnapMirror 정책을 수정할 수 있습니다.
+SnapMirror S3 정책을 수정하여 복구 시점 목표(RPO) 또는 복제 처리량의 상한선인 스로틀을 변경할 수 있습니다. System Manager 또는 ONTAP CLI를 사용하여 정책을 수정할 수 있습니다.
 
 [role="tabbed-block"]
 ====
 .시스템 관리자
 --
-. 보호 > 관계 * 를 클릭한 다음 수정할 관계에 대한 보호 정책을 선택합니다.
-. 정책 이름 옆에 있는 을 image:icon_kabob.gif["메뉴 옵션 아이콘"] 클릭한 다음 * 편집 * 을 클릭합니다.
+. *보호 > 관계*를 선택한 다음 수정하려는 관계에 대한 보호 정책을 선택합니다.
+. 정책 이름 옆의 image:icon_kabob.gif["메뉴 옵션 아이콘"]을(를) 선택한 다음 *편집*을 선택합니다.
 
 
 --
@@ -29,8 +29,12 @@ SnapMirror S3 정책 수정:
 
 매개 변수:
 
-* `-rpo`: 복구 지점 목표의 시간을 초 단위로 지정합니다.
-* `-throttle`: 처리량/대역폭에 대한 상한을 킬로바이트/초 단위로 지정합니다.
+* `-rpo`: 복구 시점 목표에 걸리는 시간을 초 단위로 지정합니다.
+* `-throttle`: 이 정책을 사용하는 각 SnapMirror S3 관계에 대해 오브젝트 데이터가 전송되는 평균 속도의 상한을 초당 킬로바이트 단위로 지정합니다. 기본값은 `unlimited` (0)입니다.
++
+
+NOTE: SnapMirror S3는 전체 오브젝트를 전송합니다. ONTAP은 각 오브젝트 전송을 시작하기 전에 스로틀을 확인합니다. 스로틀은 이미 전송 중인 오브젝트의 전송 속도를 제한하지 않으므로 해당 전송은 사용 가능한 모든 대역폭을 사용할 수 있습니다.
+
 
 
 ....
