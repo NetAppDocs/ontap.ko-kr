@@ -2,7 +2,7 @@
 sidebar: sidebar 
 permalink: snapmirror-active-sync/prerequisites-reference.html 
 keywords: SM-BC, SMBC, prerequisites, planning, software, hardware, licensing, protocols, network, snapmirror active sync 
-summary: SnapMirror 액티브 동기화 솔루션 배포를 계획할 때 고려해야 할 몇 가지 사전 요구 사항이 있습니다. 
+summary: SnapMirror 액티브 동기화 배포를 계획하기 위한 하드웨어, 소프트웨어, 라이선스, 네트워킹 및 프로토콜 필수 요건을 검토하십시오. 
 ---
 = ONTAP SnapMirror Active Sync를 위한 필수 구성 요소
 :hardbreaks:
@@ -14,7 +14,7 @@ summary: SnapMirror 액티브 동기화 솔루션 배포를 계획할 때 고려
 
 
 [role="lead"]
-SnapMirror 활성 동기화 배포를 계획할 때 다양한 하드웨어, 소프트웨어 및 시스템 구성 요구 사항을 충족하는지 확인하십시오.
+SnapMirror 액티브 싱크 배포를 계획할 때 하드웨어, 소프트웨어 및 시스템 구성 요구 사항을 충족하는지 확인하십시오.
 
 
 
@@ -22,7 +22,7 @@ SnapMirror 활성 동기화 배포를 계획할 때 다양한 하드웨어, 소�
 == 하드웨어
 
 .SAN 지원
-다음 표에서는 지원되는 NetApp 클러스터 구성을 간략하게 보여 줍니다.
+이 표에는 지원되는 NetApp 클러스터 구성이 나열되어 있습니다.
 
 [cols="25,25,25,25"]
 |===
@@ -51,7 +51,7 @@ A-시리즈, C-시리즈
  a| 
 자동 페일오버 듀플렉스(대칭형 액티브/액티브), 자동 페일오버(비대칭형 액티브/패시브)
  a| 
-* 2 (ONTAP 9.9.1 이상
+* 2 (ONTAP 9.9.1 이상)
 * 4 (대칭형 액티브/액티브 구성의 ONTAP 9.16.1)
 
 
@@ -70,7 +70,7 @@ ASA r2
 
 |===
 .NAS 지원
-다음 표에서는 지원되는 NetApp 클러스터 구성을 간략하게 보여 줍니다.
+이 표에는 지원되는 NetApp 클러스터 구성이 나열되어 있습니다.
 
 [cols="25,25,25,25"]
 |===
@@ -99,7 +99,7 @@ AFX
 
 |===
 .크로스 플랫폼 복제
-아래 표에는 클러스터 유형 간 복제 기능이 간략하게 정리되어 있습니다.
+이 표에는 클러스터 유형 간 복제 지원 여부가 나와 있습니다.
 
 [cols="33,33,33"]
 |===
@@ -204,7 +204,7 @@ SnapMirror Active Sync는 NVMe 프로토콜을 사용하여 다음을 지원하�
 ** 비대칭 액티브/패시브 구성
 ** 일관성 그룹 크기의 변화
 +
-SnapMirror 액티브 싱크에서 NVMe 프로토콜을 사용할 경우 일관성 그룹을 중단 없이 확장하거나 축소할 수 없습니다. SnapMirror 액티브 싱크에서 NVMe 프로토콜을 사용할 경우 일관성 그룹 확장 및 축소 작업은 중단을 수반합니다.
+SnapMirror 액티브 동기화와 함께 NVMe 프로토콜을 사용할 때 일관성 그룹을 확장하거나 축소하면 중단이 발생합니다.
 
 ** 동일한 일관성 그룹에서 LUN과 네임스페이스가 공존합니다.
 
@@ -226,7 +226,7 @@ NFSv3 이상 버전에서는 중단 없는 페일오버가 지원됩니다.
 
 
 
-NAS 클러스터는 무중단 페일오버를 위해 기본 클러스터와 보조 클러스터에 동일한 IP 주소 및 프로토콜 구성이 필요합니다. SVM은 동일한 IP 주소와 프로토콜로 구성할 수 있으므로 SnapMirror 액티브 싱크는 SVM 수준에서 NAS 구성을 지원합니다. 그러나 보조 SVM은 기본 SVM과의 IP 충돌을 방지하기 위해 페일오버가 발생할 때까지 LIF가 다운된 상태로 유지되어야 하므로 비활성(실행되지 않음) 상태를 유지합니다.
+무중단 페일오버를 지원하려면 NAS 클러스터의 기본 및 보조 클러스터에 동일한 IP 주소 및 프로토콜 구성이 필요합니다. SVM은 동일한 IP 주소와 프로토콜로 구성할 수 있으므로 SnapMirror 액티브 싱크는 SVM 수준에서 NAS 구성을 지원합니다. 그러나 보조 SVM은 페일오버가 발생할 때까지 LIF가 다운된 상태로 유지되어야 하므로 휴면 상태(실행되지 않음)를 유지하며, 이는 기본 SVM과의 IP 주소 충돌을 방지합니다.
 
 
 
@@ -242,7 +242,7 @@ SnapMirror active sync for NAS를 사용하면 기본 및 보조 SVM을 서로 �
 [[ntfs-security-style]]
 == NTFS 보안 스타일
 
-NTFS 보안 스타일은 SAN용 SnapMirror 액티브 싱크 볼륨에서는 지원되지 *않습니다*. NTFS 보안 스타일은 NAS용 SnapMirror 액티브 싱크에서 지원됩니다.
+SAN용 SnapMirror active sync 볼륨에서는 NTFS 보안 스타일이 지원되지 *않습니다*. NAS용 SnapMirror active sync에서는 NTFS 보안 스타일이 지원됩니다.
 
 
 
@@ -262,8 +262,8 @@ ONTAP Mediator에 대한 자세한 내용은 link:https://docs.netapp.com/us-en/
 [[other-prerequisites]]
 == 기타 필수 구성 요소
 
-* ONTAP 9.15.1 이전 버전에서는 읽기/쓰기 대상 볼륨(비대칭 액티브-패시브 구성에서 DP 볼륨을 읽기/쓰기 볼륨으로 변환한 볼륨)에서 SnapMirror 액티브 동기화 관계가 지원되지 않습니다. 읽기/쓰기 볼륨을 사용하려면 먼저 볼륨 수준 SnapMirror 관계(비동기 또는 동기)를 생성한 다음 해당 관계를 삭제하여 DP 볼륨으로 변환해야 합니다. 자세한 내용은 link:convert-active-sync-task.html["기존 SnapMirror 관계를 SnapMirror 활성 동기화로 변환"]을 참조하십시오.
-* SnapMirror Active Sync를 사용하는 스토리지 VM은 클라이언트 컴퓨터로 Active Directory에 가입할 수 없습니다.
+* ONTAP 9.15.1 이전 버전에서는 읽기/쓰기 대상 볼륨(비대칭 액티브-패시브 구성에서 DP 볼륨을 읽기/쓰기 볼륨으로 변환한 볼륨)에서 SnapMirror 액티브 동기화 관계가 지원되지 않습니다. 읽기/쓰기 볼륨을 사용하려면 먼저 볼륨 수준 SnapMirror 관계(비동기 또는 동기)를 생성한 다음 해당 관계를 삭제하여 DP 볼륨으로 변환해야 합니다. 자세한 내용은 link:convert-active-sync-task.html["기존 SnapMirror 관계를 SnapMirror 활성 동기화로 변환"] 참조하십시오.
+* SAN용 SnapMirror active sync를 사용하는 스토리지 VM은 클라이언트 컴퓨터로 Active Directory에 가입할 수 없습니다.
 
 
 
