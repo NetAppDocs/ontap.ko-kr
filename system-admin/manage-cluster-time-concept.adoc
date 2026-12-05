@@ -4,7 +4,7 @@ sidebar: sidebar
 keywords: manage, cluster, time, administrator, ntp, network, time, protocol, zone 
 summary: ONTAP를 사용하면 클러스터에서 시간대, 날짜 및 시간을 수동으로 설정할 수 있지만 클러스터 시간을 동기화하도록 NTP 서버를 구성해야 합니다. 
 ---
-= ONTAP 클러스터 시간 관리(클러스터 관리자만 해당)
+= 클러스터 관리자를 위한 ONTAP의 클러스터 시간 관리
 :allow-uri-read: 
 :icons: font
 :imagesdir: ../media/

@@ -4,7 +4,7 @@ sidebar: sidebar
 keywords: administrative, privilege, levels, parameters, commands, admin, advanced, diagnostic 
 summary: ONTAP 명령 및 매개 변수는 admin, advanced, diagnostic의 세 가지 권한 수준으로 정의됩니다. 권한 수준은 작업 수행에 필요한 기술 수준을 반영합니다. 
 ---
-= ONTAP CLI 명령에 대한 권한 수준을 이해합니다
+= ONTAP CLI 명령에 대한 권한 수준
 :allow-uri-read: 
 :icons: font
 :imagesdir: ../media/

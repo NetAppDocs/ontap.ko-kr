@@ -4,7 +4,7 @@ sidebar: sidebar
 keywords: command, manage, ssl, security, protocol, cluster, storage, virtual, machine, svm 
 summary: security ssl 명령을 사용하여 클러스터 또는 스토리지 가상 머신의 SSL 프로토콜을 관리합니다. 
 ---
-= SSL 관리를 위한 명령입니다
+= SSL 관리를 위한 ONTAP 명령어
 :allow-uri-read: 
 :icons: font
 :imagesdir: ../media/

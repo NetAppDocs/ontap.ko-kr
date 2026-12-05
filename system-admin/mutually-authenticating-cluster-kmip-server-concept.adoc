@@ -4,7 +4,7 @@ sidebar: sidebar
 keywords: mutually, authenticate, cluster, kmip, server, ssl, key, management, interoperability, protocol, storage, encryption 
 summary: '클러스터와 외부 키 관리자(예: 키 관리 상호 운용성 프로토콜 서버) 간의 상호 인증을 통해 키 관리자는 SSL을 사용하여 KMIP를 통해 클러스터와 통신할 수 있습니다. 이는 애플리케이션 또는 특정 기능이 보안 데이터 액세스를 제공하기 위해 보안 키를 필요로 할 때 수행됩니다.' 
 ---
-= ONTAP 클러스터와 KMIP 서버 개요 상호 인증
+= ONTAP과 KMIP 서버 간의 상호 인증에 대해 알아보십시오.
 :allow-uri-read: 
 :icons: font
 :imagesdir: ../media/

@@ -83,6 +83,15 @@ SnapMirror 활성 동기화 환경에서 계획되지 않은 사이트 장애 �
 
 
 
+[[proxmox-ve]]
+=== Proxmox VE
+
+ONTAP 9.19.1부터 SnapMirror 액티브 싱크는 Proxmox VE를 지원합니다.
+
+Proxmox VE 지원에 대한 자세한 내용은 link:https://docs.netapp.com/us-en/netapp-solutions-virtualization/proxmox/proxmox-business-continuity.html["SnapMirror 액티브 싱크를 활용한 Proxmox VE 비즈니스 연속성에 대해 알아보세요."^]을(를) 참조하십시오.
+
+
+
 [[ontap-interoperability]]
 == ONTAP 상호 운용성
 

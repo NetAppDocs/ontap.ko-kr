@@ -21108,7 +21108,6 @@
   <block id="05f1c48d6a04191c08fd55644996ea66" category="list-text">고급 권한 레벨의 'system configuration backup show' 명령을 사용하여 클러스터가 원하는 구성에 있을 때 생성된 클러스터 구성 백업 파일을 찾습니다.</block>
   <block id="596d25d25eb210b35a4421aa963f7027" category="list-text">클러스터 구성 백업 파일이 클러스터 복구에 사용할 노드에 없으면 'system configuration backup copy' 명령을 사용하여 복구 노드에 복사합니다.</block>
   <block id="3b0812801740fc81ed93e9054ee44e34" category="summary">클러스터 또는 SVM(Storage Virtual Machine)에 대한 웹 서비스를 설정 또는 해제하고, 웹 서비스 설정을 표시하고, 역할 사용자가 웹 서비스에 액세스할 수 있는지 여부를 제어할 수 있습니다.</block>
-  <block id="2c3ffb71e105a7155f868fbf23d1656c" category="doc">웹 서비스 관리 개요</block>
   <block id="d6fc95d5d8fcf2a4b4beb478eb52047c" category="paragraph">다음과 같은 방법으로 클러스터 또는 SVM을 위한 웹 서비스를 관리할 수 있습니다.</block>
   <block id="19780b6391c6fd1b6149e9ba2126f852" category="list-text">특정 웹 서비스 활성화 또는 비활성화</block>
   <block id="54dfe272712ed97e6bcc53697599e51e" category="list-text">웹 서비스에 대한 액세스가 암호화된 HTTP(SSL)로만 제한되는지 여부 지정</block>
@@ -21277,7 +21276,6 @@
   <block id="410aade5f2e3aaeac4738d08e3587b06" category="list-text">클러스터 복제 링의 상태를 표시하려면 고급 권한 수준에서 'cluster ring show' 명령을 사용합니다.</block>
   <block id="8afc18012655064457b0c72e89098744" category="paragraph">다음 예에서는 Node0이라는 노드의 VLDB 복제 링 상태를 표시합니다.</block>
   <block id="260ebab3b7ca4adc3b119cc828524a59" category="summary">보안 감사 명령을 사용하여 audit.log 파일에 기록되는 관리 작업을 관리할 수 있습니다. 클러스터 로그 전달 명령을 사용하여 감사 로그를 전달할 대상을 관리할 수 있습니다.</block>
-  <block id="11bae66b9a0aaefbb422e720e1eade69" category="doc">관리 작업에 대한 감사 설정을 관리하는 명령입니다</block>
   <block id="7314cece0d2bd1818b0f74237494bb78" category="paragraph">'Security audit' 명령어를 이용하여 Audit.log 파일에 기록되는 관리활동을 관리한다. '클러스터 로그 전달' 명령을 사용하여 감사 로그를 전달할 대상을 관리합니다.</block>
   <block id="1161ecc32a5f4e853694af89ec61cd88" category="paragraph">ONTAP CLI 또는 API의 GET 요청을 기본 설정 요청과 함께 감사 로그('audit.log' 파일)에 기록하도록 지정합니다</block>
   <block id="5cc46f31227627002cb8327d63bf4bd0" category="paragraph">보안 감사 수정</block>
@@ -22332,7 +22330,6 @@
   <block id="b7a04084e8d25fb35c6c029de3c8de63" category="paragraph">클러스터 또는 SVM과 관련된 디지털 인증서가 신뢰할 수 있는 CA에 서명되었는지 확인합니다.</block>
   <block id="759e1207ca10c206ade3e6d2150c4897" category="paragraph">'Security certificate generate -csr' 명령어를 이용하여 디지털 인증서 서명 요청과 'security certificate install' 명령어를 이용하여 CA 서명 디지털 인증서를 설치한다. 웹 서비스를 제공하는 클러스터 또는 SVM의 SSL 구성을 관리하려면 '보안 SSL' 명령을 사용합니다.</block>
   <block id="bc75a349ef4d80a90607b9da27e60a19" category="summary">클러스터에는 클러스터 셸, 노드 쉘, 시스템 쉘과 같은 CLI 명령을 위한 서로 다른 세 개의 셸이 있습니다. 쉘은 서로 다른 용도로 사용되며 각각 다른 명령 집합을 가집니다.</block>
-  <block id="832520407d4acf69c77690221e1c75d0" category="doc">CLI 명령에 대한 다양한 셸 정보 개요(클러스터 관리자만 해당)</block>
   <block id="ad545d48272387cb4b7a0187a24d69dc" category="paragraph">클러스터에는 CLI 명령을 위한 _clustershell_, _nodeshell_ 및 _systemshell_의 세 가지 셸이 있습니다. 쉘은 서로 다른 용도로 사용되며 각각 다른 명령 집합을 가집니다.</block>
   <block id="f765adf539f562785e9056eca643815f" category="list-text">클러스터 쉘은 클러스터에 로그인할 때 자동으로 시작되는 네이티브 셸입니다.</block>
   <block id="c9eb37e8e4bc67324c6fc2a3960a4035" category="list-text">노드 수준에서만 적용되는 명령을 위한 특수 셸입니다.</block>
@@ -30545,7 +30542,6 @@ AFF C-Series 플랫폼에 대한 지원은 ONTAP 9.12.1, ONTAP 9.11.1 및 ONTAP 
   <block id="6d17d56f2ee92a6bafcc7ad9ae7bf4b6" category="doc">ONTAP 라이센스를 설치합니다</block>
   <block id="14d1cb6f274b5fd304f9abac31ff31c8" category="list-text">하나 이상의 라이센스 키 추가:</block>
   <block id="920379e478bf146b3eaad0bbfa2f20f8" category="paragraph">다음 예에서는 파일이 이 위치에 있는 경우 로컬 노드 "/mroot/etc/lic_file"에서 라이센스를 설치합니다.</block>
-  <block id="d9374af96a68f98b2e73d35fada43a6f" category="doc">ONTAP 라이센스 개요</block>
   <block id="a167444fdea2847400372052380975f2" category="section-title">ONTAP One에 포함된 라이선스</block>
   <block id="3af5239361083813685ae4a7fb1cac04" category="cell">ONTAP 키가 포함됩니다</block>
   <block id="1cc4944bf9485eca6feb53bc7161cb17" category="cell">NFS, SMB, S3</block>
@@ -30568,7 +30564,6 @@ AFF C-Series 플랫폼에 대한 지원은 ONTAP 9.12.1, ONTAP 9.11.1 및 ONTAP 
   <block id="931418be7e76fbe8a2692a2f26553705" category="inline-link">NetApp: ONTAP 소유 권한 위험 상태입니다</block>
   <block id="9a5e743e626a0d17eb9078dfdfc52837" category="paragraph"><block ref="9a5e743e626a0d17eb9078dfdfc52837" category="inline-link-rx"></block></block>
   <block id="1010e91ebb8851b6c68534d49305c08d" category="summary">시스템에서 ONTAP 9.10.1 이상을 실행 중인 경우 NetApp Support 사이트에서 ONTAP One 또는 ONTAP Core용 NLF를 다운로드하여 기존 시스템에서 라이센스 파일이나 28자 라이센스 키를 업그레이드할 수 있습니다.</block>
-  <block id="8bc40a36ecc60031ce434f640d0549c0" category="doc">NetApp Support 사이트에서 NetApp 라이센스 파일(NLF)을 다운로드합니다</block>
   <block id="06c5f5f4cab0d2db552399ba21346bee" category="paragraph">시스템에서 ONTAP 9.10.1 이상을 실행 중인 경우 NetApp Support 사이트에서 ONTAP One용 NLF 또는 ONTAP Core용 NLF를 다운로드하여 기존 시스템의 번들 라이센스 파일을 업그레이드할 수 있습니다.</block>
   <block id="8d45cfb2e7e63795449ee6b00d3fb406" category="inline-link">별도로 요청하십시오</block>
   <block id="98a8d032747af3c95eda8dfdc2232ddb" category="open-title">기존 NLF를 업그레이드합니다</block>
@@ -36570,7 +36565,6 @@ HTTPS가 활성화된 경우 SSL/TLS와의 올바른 통합을 위해 CA 인증�
   <block id="10b92e5d2976adeb9b51142145783feb" category="paragraph"><block ref="4d58fb100222c0c2e4e330988d45daff" prefix="" category="inline-code"></block></block>
   <block id="4935182e9ab1e7b4ecd73f9188b34e9c" category="list-text">원하지 않는 루트 볼륨 스냅샷 삭제:</block>
   <block id="140ac2598d0ed8893af71be341a62798" category="paragraph"><block ref="e6bdb6a7de9c782c467224d4aa49f76e" prefix="" category="inline-code"></block></block>
-  <block id="4133ca6b460a48edb96faf60abb903e3" category="doc">ONTAP에서 웹 프로토콜 엔진을 관리합니다</block>
   <block id="48d4dd5a02b664438ae069b5ed012aa7" category="list-text">ONTAP 9.11.1부터 TLSv1, TLSv1.1 및 SSLv3이 비활성화되고 TSLv1.2 및 TSLv1.3만 활성화됩니다. ONTAP 9 내부와 외부의 다른 시스템 및 통신에 영향을 줍니다. FIPS 140-2 규정 준수 모드를 활성화한 후 이후에 사용하지 않도록 설정하는 경우 TLSv1, TLSv1.1 및 SSLv3은 비활성화 상태로 유지됩니다. TLSv1.2 또는 TLSv1.3은 이전 구성에 따라 활성화된 상태로 유지됩니다.</block>
   <block id="c3b8245759690c3b264a6576ab5dc35a" category="summary">덤프는 ONTAP의 스냅샷 기반 백업 및 복구 솔루션으로, 스냅샷에서 테이프 디바이스로 파일 및 디렉토리를 백업하고 백업된 데이터를 스토리지 시스템에 복구할 수 있도록 지원합니다.</block>
   <block id="4b22724c2e534f7ad980782538037212" category="paragraph">덤프 백업을 수행할 때 백업에 사용할 스냅샷을 지정할 수 있습니다. 백업에 대한 스냅샷을 지정하지 않으면 덤프 엔진이 백업에 대한 스냅샷을 생성합니다. 백업 작업이 완료되면 덤프 엔진이 이 스냅샷을 삭제합니다.</block>
@@ -38405,14 +38399,10 @@ HTTPS가 활성화된 경우 SSL/TLS와의 올바른 통합을 위해 CA 인증�
   <block id="24956e09412c486b82aa4089cdca47b7" category="doc">RSH 요청을 사용하여 ONTAP 클러스터에 액세스합니다</block>
   <block id="dcf4da1bacef8c66ff017d3ddaa042fb" category="doc">SSH 요청을 사용하여 ONTAP 클러스터에 액세스합니다</block>
   <block id="baa5254ba5954a2a981025d875b4ad9e" category="doc">텔넷 요청을 사용하여 ONTAP 클러스터에 액세스합니다</block>
-  <block id="2328433afb45249df0d8b9db0d73d85d" category="doc">ONTAP CLI man 페이지에 액세스하는 방법</block>
   <block id="0e3561a80519a98db01a5174259401c4" category="doc">노드의 시리얼 포트를 사용하여 ONTAP 클러스터에 액세스합니다</block>
   <block id="34a8caf52c6f3504f535fb99f02d3199" category="doc">시스템 콘솔에서 노드의 ONTAP SP/BMC에 액세스합니다</block>
   <block id="6509b0ba89c6153d13a2e2e356deb199" category="doc">ONTAP 노드의 시스템 콘솔에 액세스합니다</block>
   <block id="9b16e6d0cac39326cc88461df55b0373" category="doc">웹 브라우저를 사용하여 ONTAP 노드 로그, 코어 덤프 및 MIB 파일에 액세스합니다</block>
-  <block id="135d38a9ec654caa8eeef845297907af" category="doc">클러스터 사용자 계정을 사용하여 ONTAP 서비스 프로세서에 액세스합니다</block>
-  <block id="7f31349f91690d443cc66097f2be19bc" category="doc">ONTAP CLI 명령에 대한 권한 수준을 이해합니다</block>
-  <block id="a3fae68d6c6efd6f484a66d02c7e6ff8" category="doc">ONTAP 베이스보드 관리 컨트롤러를 사용하여 노드를 원격으로 관리합니다</block>
   <block id="83c3c587dc0f0d3836b1a0776b0fb0df" category="doc">ONTAP 베이스보드 관리 컨트롤러에 대해 지원되는 CLI 명령</block>
   <block id="64239d1b0c2cb339d28ce447228028be" category="doc">ONTAP 클러스터 관리 서버에 대해 자세히 알아보십시오</block>
   <block id="cd57ff813e50a29b502933683c34bb7a" category="doc">ONTAP 클러스터 및 SVM 관리자 역할에 대해 알아보십시오</block>
@@ -38427,7 +38417,6 @@ HTTPS가 활성화된 경우 SSL/TLS와의 올바른 통합을 위해 CA 인증�
   <block id="630d202cf4d0b90fc8ce49f641ea5049" category="doc">ONTAP 로그인 배너를 만듭니다</block>
   <block id="77d9b4a8cffcd707a54c4b50295b11f3" category="doc">ONTAP 사용자를 위한 오늘의 메시지 텍스트를 만듭니다</block>
   <block id="d2ed9643c6574fb9ea115be5f5e59f7f" category="summary">field 매개 변수를 사용하여 show 명령의 출력을 줄일 수 있습니다.</block>
-  <block id="d0c7d689d2aa4fa399a2d99e38e05633" category="doc">fields 매개 변수를 사용하여 ONTAP show 명령의 출력을 제한합니다</block>
   <block id="fb72338674eecd384a3f673720fbb40b" category="paragraph">매개 변수를 명령과 함께<block ref="a7dd12b1dab17d25467b0b0a4c8d4a92" prefix=" " category="inline-code"></block> 사용하여 세부 정보를 표시하면<block ref="7aef5f885a9c89afe8ef4563814d1889" prefix=" " category="inline-code"></block> 출력이 오래 걸리고 필요한 것보다 더 많은 정보가 포함될 수 있습니다. <block ref="ec92dbc26cd120dad4e0cd275bb88a04" prefix=" " category="inline-code"></block>명령의 매개 변수를<block ref="a7dd12b1dab17d25467b0b0a4c8d4a92" prefix=" " category="inline-code"></block> 사용하면 지정한 정보만 표시할 수 있습니다.</block>
   <block id="6e38203697d0b313a227ecc74cc45c85" category="paragraph">예를 들어 를 실행하면<block ref="1f2f07de7f202f68293968084d6c72c4" prefix=" " category="inline-code"></block> 여러 개의 정보 화면이 표시될 수 있습니다. 을 사용하여 항상 표시되는 기본 필드 외에 지정된 필드만 포함하도록 출력을 사용자 지정할 수 있습니다<block ref="1519c2e443c03aa3da90d5e53d5f734d" prefix=" " category="inline-code"></block><block ref="29d17a78a358407a04f34733568bab6b" prefix=" " category="inline-code"></block>. 를 사용하면 명령에 대한 유효한 필드를 표시할<block ref="a7dd12b1dab17d25467b0b0a4c8d4a92" prefix=" " category="inline-code"></block> 수<block ref="43ecc8ce05cdaf71a3010eb6cede6b13" prefix=" " category="inline-code"></block> 있습니다.</block>
   <block id="8e4a4d24281596f5d9a7bd1cac2eabed" category="paragraph">다음 예제는 매개 변수와<block ref="ec92dbc26cd120dad4e0cd275bb88a04" prefix=" " category="inline-code"></block> 매개 변수 간의 출력 차이를 보여줍니다<block ref="7aef5f885a9c89afe8ef4563814d1889" prefix=" " category="inline-code"></block>.</block>
@@ -38448,54 +38437,36 @@ HTTPS가 활성화된 경우 SSL/TLS와의 올바른 통합을 위해 CA 인증�
   <block id="4b085394059c2b6e6da659c27aab64da" category="doc">클러스터를 복구할 ONTAP 클러스터 구성 백업 파일을 찾습니다</block>
   <block id="70eda0362d8fe93acf3c0f4b58763046" category="doc">ONTAP AutoSupport 메시지 설명을 확인합니다</block>
   <block id="be295ac553513eb5e74d13f03267efb7" category="doc">ONTAP CLI를 사용한 클러스터 관리에 대해 자세히 알아보십시오</block>
-  <block id="76cb3da5a22fe1efe05ad91e628203a4" category="doc">네트워크에서 ONTAP 관리 트래픽 격리</block>
   <block id="86ea9e5fcafd7a646a20f784d3b7f442" category="doc">CLI 명령 편집을 위한 ONTAP 바로 가기 키</block>
   <block id="22d95033068b8271482f1b0bcdc0c699" category="doc">ONTAP System Manager에 대한 웹 브라우저 액세스를 사용하거나 사용하지 않도록 설정합니다</block>
   <block id="577dfac553640c562d7bb557af9ad864" category="paragraph"><block ref="b326b5062b2f0e69046810717534cb09" prefix="[" category="inline-code"></block><block ref="68934a3e9455fa72420237eb05902327" prefix="|" category="inline-code"></block>] 를 사용하여 웹 브라우저의 System Manager 액세스를 제어할 수<block ref="8e3e6e9940bfccb5937b95a2227c9c8c" prefix=" " category="inline-code"></block> 있습니다.</block>
   <block id="18f898bd329c32bed1e393ad82f00bea" category="doc">ONTAP 로그인 배너 및 오늘의 메시지 텍스트에 대해 자세히 알아보십시오</block>
   <block id="266fd64926ec573ee0d1cd6b78f14dcc" category="summary">클러스터 또는 SVM 레벨에서 배너를 관리하고 배너가 표시되는 방식을 변경할 수 있습니다</block>
-  <block id="8db001c4def929046632e420c1d28f5a" category="doc">ONTAP 클러스터 및 SVM 레벨에 표시되는 배너 텍스트를 관리합니다</block>
   <block id="4d54dd19028e09694a119ff713d66dea" category="doc">ONTAP CLI 세션을 기록하고 녹화된 세션을 관리합니다</block>
   <block id="ae2bed27e8f16c00b74b67298884f143" category="summary">ONTAP를 사용하면 클러스터에서 시간대, 날짜 및 시간을 수동으로 설정할 수 있지만 클러스터 시간을 동기화하도록 NTP 서버를 구성해야 합니다.</block>
-  <block id="d20ee71f58b06b39db16430d1396ad30" category="doc">ONTAP 클러스터 시간 관리(클러스터 관리자만 해당)</block>
   <block id="555076d9cff4ff62f9a0ab7f916c9dfb" category="summary">노드 코어 덤프 속성을 구성 또는 표시하고 노드 코어 덤프 파일을 관리할 수 있습니다.</block>
-  <block id="6d6ad4edd104530cb7b377f5bb2f13eb" category="doc">ONTAP 클러스터의 노드 코어 덤프 관리(클러스터 관리자만 해당)</block>
   <block id="1ad119eaf16b435c1d593ba8be6b0d1f" category="doc">관리 호스트 IP 주소를 추가하여 ONTAP 서비스 프로세서에 액세스합니다</block>
   <block id="478d112c2218665d3f15342ba94ef5c5" category="doc">ONTAP 작업 및 작업 일정 관리</block>
-  <block id="6744748da118bc6159f8ddfb223021d0" category="doc">ONTAP 클러스터 및 SVM 레벨에 표시되는 오늘의 메시지를 관리합니다</block>
   <block id="4fdb3b68ad727f50ed69d3c26d9be561" category="doc">부팅 메뉴를 사용하여 ONTAP 노드를 관리합니다</block>
-  <block id="82aa298ed0e218f54b284837437ebcc8" category="doc">SP/BMC를 사용하여 ONTAP 노드를 원격으로 관리합니다</block>
   <block id="447347cceed7d4081d300e984c9465c8" category="doc">ONTAP 노드 루트 볼륨 및 루트 애그리게이트를 관리합니다</block>
-  <block id="b3809b38761ee2ef3744cca100e56b61" category="doc">ONTAP CLI에서 modify 및 delete 명령에 확장 쿼리를 사용합니다</block>
-  <block id="a627e38a3e49638fd82520e9cb0f07bc" category="doc">ONTAP SP/BMC 펌웨어 업데이트를 관리합니다</block>
-  <block id="2f8a668c1575a6fbfa3aac0d873e5b11" category="doc">ONTAP CLI 명령 디렉토리를 탐색하는 방법</block>
-  <block id="0395f651f6a15f14c6de88a858ca72df" category="doc">ONTAP CLI에서 쿼리 연산자를 사용합니다</block>
-  <block id="95572789bdbbfa85e7d246528f37d8c6" category="doc">ONTAP 명령 기록을 보고 기록에서 명령을 다시 실행합니다</block>
   <block id="5caac04a6fd5df441b93cacec2a14eec" category="doc">ONTAP 클러스터 특성을 수정합니다</block>
   <block id="c77111a2544f9f7b18df165bc28145b7" category="doc">ONTAP 노드의 특성을 수정합니다</block>
   <block id="286a9088767ef8e7af573ec87bf17c95" category="doc">ONTAP 서비스 프로세서 API 구성을 수정합니다</block>
-  <block id="6ff5bf2b1c06e1e229672fb10379c045" category="doc">ONTAP 클러스터 및 노드 구성 백업 파일의 백업 예약에 대해 자세히 알아보십시오</block>
   <block id="d8b51f026a740373c576443f2b920e5b" category="doc">ONTAP SP/BMC CLI에서 도움말 정보를 봅니다</block>
-  <block id="360ec381a9664c0e345b552e8112c2ee" category="doc">명령 입력에서 ONTAP CLI 위치 매개 변수를 사용합니다</block>
   <block id="61372fb741d91c71c863adf9f358af3c" category="doc">quorum 및 epsilon을 사용한 ONTAP 클러스터 상태 평가</block>
   <block id="91158567b24024447e5a68b4f0a42b83" category="doc">ONTAP 클러스터에서 노드를 제거합니다</block>
   <block id="89168c52c643dff107704b2b1bb907fc" category="doc">ONTAP 노드의 이름을 바꿉니다</block>
   <block id="64e6b9a9e6323586e46ae47ff0ae58dd" category="doc">ONTAP 클러스터 구성 백업 파일을 사용하여 클러스터를 복원합니다</block>
   <block id="82859ee78be4ae31a78c2675c49ae57d" category="doc">ONTAP 노드 구성 백업 파일을 사용하여 노드를 복구합니다</block>
-  <block id="eb1585bdca0697211e50a954f8f87eab" category="doc">ONTAP CLI에서 값을 지정하는 규칙을 이해합니다</block>
   <block id="40537bdf36de4bd9fb7710f52e591f15" category="doc">ONTAP CLI에 대한 디스플레이 기본 설정을 지정합니다</block>
   <block id="c073672481e123a75d33f515f4a55c14" category="doc">ONTAP CLI에서 권한 수준을 설정한다</block>
   <block id="dc01b805d9d82a0d3f750aaa30d507ca" category="doc">단일 노드 ONTAP 클러스터를 관리합니다</block>
   <block id="468eb66a8b0f2b7149099d322073b8b8" category="doc">ONTAP SP/BMC 네트워크 구성에 대해 자세히 알아봅니다</block>
-  <block id="577b2f653482e5154018329739c76ce4" category="doc">펌웨어 업데이트에 ONTAP SP/BMC 및 네트워크 인터페이스를 사용합니다</block>
-  <block id="81ea1c0d99e8a191fed8e90cb30432eb" category="doc">ONTAP SP CLI, SP 콘솔 및 시스템 콘솔 세션이 어떻게 관련되어 있는지 알아보십시오</block>
   <block id="a1bf64e735770c84f43a65f3528bd5c0" category="doc">ONTAP 서비스 프로세서를 사용한 원격 노드 관리</block>
   <block id="94a6fd2aaf15eb9c7b6125678d921c08" category="doc">시스템 센서 명령 출력의 ONTAP SP 센서 상태 값입니다</block>
   <block id="96d89353af0d7c025850e39f6bcdba7f" category="doc">ONTAP SSH 로그인 보안</block>
   <block id="e2b82ca3a64b175d157dc35175cb5160" category="doc">유지보수 또는 문제 해결을 위해 ONTAP 노드를 시작하거나 중지합니다</block>
   <block id="394fa931fed143b16262b353f83a3545" category="doc">노드를 ONTAP 클러스터와 동기화하여 클러스터 전체 쿼럼을 보장합니다</block>
-  <block id="85622a65a59a7dd7f7641170f4766de3" category="doc">ONTAP 클러스터에 있는 시스템 볼륨의 스토리지 용량 활용률을 확인합니다</block>
-  <block id="bb1f0e42fc3b91dcf54e5b5dcf3205b9" category="doc">임계값 기반 SP 센서 판독 및 상태를 사용하여 ONTAP 노드 상태 모니터링</block>
   <block id="4519e96c84aba4c336601823ddb844ab" category="doc">ONTAP 클러스터의 SVM 유형</block>
   <block id="5df0b3c7d91d7ad9bd372eb26362b356" category="sidebar">FlexCache 볼륨 감사에 대해 자세히 알아보십시오</block>
   <block id="2b9e4f1d12477d7c60c4bdda5204b441" category="doc">ONTAP 파일 시스템 분석에 대해 알아보십시오</block>
@@ -38548,7 +38519,6 @@ HTTPS가 활성화된 경우 SSL/TLS와의 올바른 통합을 위해 CA 인증�
   <block id="943f0587436deccc767c3e14aaab4377" category="doc">디지털 자문 및 ONTAP AutoSupport에 대해 알아보기</block>
   <block id="532d7b4fc3af985ec7f0e5613d44af9d" category="doc">예약된 유지 관리 기간 동안 ONTAP AutoSupport 케이스 생성을 억제합니다</block>
   <block id="e1d2c2627c8ae658fdab33510ffc1803" category="doc">ONTAP AutoSupport 이벤트 트리거 메시지에 대해 알아봅니다</block>
-  <block id="6afa0cded8f60f6eb878d6b3552a2f47" category="doc">ONTAP AutoSupport OnDemand가 기술 지원 부서의 제공 지침을 받는 방법에 대해 알아보십시오</block>
   <block id="88fa720ee5a564a42b71f311e54b2b31" category="doc">ONTAP AutoSupport 설정을 관리합니다</block>
   <block id="93971915d85182a0248b00cc3a763834" category="doc">ONTAP AutoSupport 매니페스트에 포함된 정보에 대해 알아봅니다</block>
   <block id="47f6d36840d6b612b6c4ff88d3452cd7" category="doc">ONTAP AutoSupport 심각도 유형에 대해 알아봅니다</block>
@@ -38560,18 +38530,12 @@ HTTPS가 활성화된 경우 SSL/TLS와의 올바른 통합을 위해 CA 인증�
   <block id="b3c60defd597147ae4f1e6cc91e6b1ca" category="doc">ONTAP 시스템 상태 경고 사용자 지정에 대해 자세히 알아보십시오</block>
   <block id="718ebbfbf6bbd55760b6a1649b9adf02" category="doc">ONTAP 환경 정보 보기</block>
   <block id="9617e3eb0434d03cd1533218d75148ca" category="doc">성능이 저하된 ONTAP 시스템 상태에 대한 응답에 대해 자세히 알아보십시오</block>
-  <block id="b7a4756d49607b1eff60cc5c46316871" category="doc">이벤트가 트리거되는 ONTAP AutoSupport 메시지에서 보낸 파일에 대해 알아봅니다</block>
   <block id="5f0b78293aed919a1153e30ade495d88" category="doc">ONTAP 감사 로그 대상을 관리합니다</block>
-  <block id="62dde522a5a3b3981437152aff103522" category="doc">ONTAP AutoSupport 상태 경고 트리거에 대해 자세히 알아보십시오</block>
   <block id="b1203d5181d1400eb4fc62b58ea9e6ae" category="doc">ONTAP 상태 모니터링 구성 요소에 대해 알아보십시오</block>
-  <block id="e3162760d6a63b8512e71d61fd308f7b" category="doc">사용 가능한 ONTAP 클러스터 상태 모니터에 대해 자세히 알아보십시오</block>
   <block id="e5313761fc7c374dd88c99065038c4ac" category="doc">ONTAP AutoSupport에 대해 자세히 알아보십시오</block>
-  <block id="82edc16f349e37efb153af1845338dc1" category="doc">ONTAP 감사 로깅 구현에 대해 자세히 알아보십시오</block>
   <block id="a1f9f2a09950fe8a54c68f4171fd77fc" category="doc">ONTAP 시스템 상태 경고를 자동으로 수신합니다</block>
   <block id="b201dc421ab51db9860c38fb68e15ab6" category="doc">ONTAP AutoSupport 사용을 준비합니다</block>
   <block id="c451b1900ca2fa2c2f6531760fa1d0d0" category="doc">성능이 저하된 ONTAP 시스템 상태에 응답합니다</block>
-  <block id="d2c0b794ea88311b24aedd5fbee9807c" category="doc">ONTAP 시스템 상태 경고 응답에 대해 알아보십시오</block>
-  <block id="330042fb63e0e96cbd5b5a1155e7a245" category="doc">ONTAP AutoSupport를 설정합니다</block>
   <block id="d29c2f8fd7168d9340e3ce292654dd9c" category="doc">전자 메일로 보낸 ONTAP AutoSupport 메시지의 구조에 대해 알아봅니다</block>
   <block id="31b463ee2206477dc34debc27f243f1c" category="doc">ONTAP 시스템 상태 모니터링에 대해 알아보십시오</block>
   <block id="6545f3bf54c8e99f91495a94441a94c9" category="doc">SMTP를 통한 ONTAP AutoSupport 메시지 배달 문제 해결</block>
@@ -38581,7 +38545,6 @@ HTTPS가 활성화된 경우 SSL/TLS와의 올바른 통합을 위해 CA 인증�
   <block id="033edd1e21134c4a5f9dc89307973f81" category="doc">ONTAP AutoSupport 메시지 유형 및 내용</block>
   <block id="c038437785e9a1e6378f24e6b236138f" category="doc">ONTAP AutoSupport 코어 덤프 파일을 업로드합니다</block>
   <block id="16dd8861865c2799b5cc5688fae05e21" category="doc">ONTAP AutoSupport 성능 아카이브 파일을 업로드합니다</block>
-  <block id="cbeaa451e472056f25d1961175340d03" category="doc">ONTAP AutoSupport 메시지를 보내는 시기와 위치에 대해 알아봅니다</block>
   <block id="007a701e91cdfb37201a53977fddd2b4" category="doc">ONTAP 파일 시스템 분석 활성화</block>
   <block id="74ffceaffabea1433acab340499647a0" category="doc">ONTAP 파일 시스템 작업을 봅니다</block>
   <block id="7051d584e6e3d90f1cdc6809e10d0f36" category="list-text">중복제거, 압축, 컴팩션과 같은 스토리지 효율성 기술</block>
@@ -41793,8 +41756,6 @@ HTTPS가 활성화된 경우 SSL/TLS와의 올바른 통합을 위해 CA 인증�
   <block id="7e3dc8835f29e27769dff3c9b2cd823c" category="doc">ONTAP 클러스터에 대한 CA 서명 서버 인증서 설치</block>
   <block id="2ba61f1d6ebebb18a3d0f42f7bdeadef" category="doc">ONTAP 웹 서비스에 대한 액세스 관리</block>
   <block id="48a8b04a1db5f581ea72f4823d9b9837" category="paragraph">노드의 로그 파일이나 코어 덤프 파일에 액세스하라는 요청이 있을 경우 <block ref="0b0760e072413088ea8460c3b4f43dbe" prefix=" " category="inline-code"></block> 웹 서비스는 파일이 있는 노드에서 다른 노드의 루트 볼륨으로의 마운트 지점을 자동으로 생성합니다. 마운트 지점을 수동으로 생성할 필요는 없습니다.</block>
-  <block id="aaa3f3888a97e699206974d41520f668" category="doc">ONTAP 에서 SSL 관리</block>
-  <block id="1dfa83cc139f4f5d631fc6a4784a124d" category="doc">ONTAP 클러스터와 KMIP 서버 개요 상호 인증</block>
   <block id="659920c3d3b445d73a164cd27a17014f" category="paragraph">감사 로그에 기록된 관리 활동은 표준 AutoSupport 보고서에 포함되고, 특정 로깅 활동은 EMS 메시지에 포함됩니다. 또한 감사 로그를 지정한 대상으로 전송할 수 있으며, ONTAP CLI 또는 웹 브라우저를 사용하여 감사 로그 파일을 표시할 수 있습니다.</block>
   <block id="d094c449ca911e760aea3ef984b790e0" category="inline-link-macro">피어링된 클러스터에서 시작된 원격 관리 활동은 클러스터 간 작업을 사용하여 기록될 수도 있습니다.</block>
   <block id="3a5bf5142da1f2361fc59cda3f82d5dc" category="paragraph">ONTAP 9.17.1부터 ONTAP 9.16.1 P4 이상 9.16.1 패치 릴리스에서는<block ref="738e3caeb14db7327761e1a0976783d2" category="inline-link-macro-rx"></block>. 이러한 활동에는 다른 클러스터에서 발생하는 사용자 중심 작업과 내부 작업이 포함됩니다</block>
@@ -41811,7 +41772,6 @@ HTTPS가 활성화된 경우 SSL/TLS와의 올바른 통합을 위해 CA 인증�
   <block id="accb6ee99512d9362d78a89bcd2d4cb1" category="paragraph">ONTAP 기록 관리 활동 <block ref="3ac51d918677d54d873ac127ce18f6e8" prefix=" " category="inline-code"></block> 노드 파일입니다. CLI 명령용 세 가지 셸(클러스터셸, 노드셸, 비대화형 시스템셸)과 API 명령이 여기에 기록됩니다. 대화형 시스템셸 명령은 기록되지 않습니다. 감사 로그에는 클러스터의 모든 노드가 동기화되었는지 여부를 보여주는 타임스탬프가 포함됩니다.</block>
   <block id="c7096974adbf092d3864657b6314ca6d" category="inline-link">감사 로그 전달 활성화</block>
   <block id="6def62a5c926422e19b5a7285a6479bb" category="paragraph">GET 감사를 활성화할 때, 빠른 로그 순환으로 인한 데이터 손실을 방지하기 위해 로그 전달을 구성하는 것이 좋습니다. 자세한 내용은 다음 기술 자료 문서를 참조하세요. <block ref="55ac4f20b0fb38f4e08b62dd4c923821" category="inline-link-rx"></block> .</block>
-  <block id="edef55ead3531512a26a866969511e11" category="doc">ONTAP 웹 서비스 액세스 문제 해결</block>
   <block id="79c2404db5e3585ea0953c16100f5863" category="summary">HSTS를 사용하여 ONTAP 웹 서비스에 대한 HTTPS 연결을 적용합니다.</block>
   <block id="7eb354ed6585b1167e8afc3d97ec8d3c" category="doc">ONTAP 웹 서비스에 HSTS 사용</block>
   <block id="72d79b89b12d367a9be1790dfddecf95" category="paragraph">HTTP Strict Transport Security(HSTS)는 프로토콜 다운그레이드 공격 및 쿠키 하이재킹과 같은 중간자 공격으로부터 웹사이트를 보호하는 웹 보안 정책 메커니즘입니다. HSTS는 HTTPS 사용을 강제함으로써 사용자 브라우저와 서버 간의 모든 통신이 암호화되도록 보장합니다. ONTAP 9.17.1부터 ONTAP ONTAP 웹 서비스에 HTTPS 연결을 강제할 수 있습니다.</block>
@@ -41833,7 +41793,6 @@ HTTPS가 활성화된 경우 SSL/TLS와의 올바른 통합을 위해 CA 인증�
   <block id="1c45ef8b9cb6266a04dfc0a9d6d30d44" category="inline-link-macro">RFC 6797 - HTTP 엄격한 전송 보안(HSTS)</block>
   <block id="660f92f9d5932c325e243709f3abc871" category="paragraph"><block ref="660f92f9d5932c325e243709f3abc871" category="inline-link-macro-rx"></block></block>
   <block id="5c8e855c5bdbb233a71bf9776f6fba3a" category="doc">ONTAP 에서 OCSP를 사용하여 디지털 인증서가 유효한지 확인합니다.</block>
-  <block id="3ff112fdf8011d2c6428b0d180daf1ec" category="doc">ONTAP 에서 인증서를 사용하여 원격 서버의 신원을 확인하는 방법에 대해 알아보세요.</block>
   <block id="8647c5a1dd4a57f3753daf02878ba61f" category="doc">ONTAP 에서 TLS 기반 애플리케이션의 기본 인증서 보기</block>
   <block id="991e80ffdf0741c829840d8909dbeae8" category="inline-link">새 볼륨에서 FSA 비활성화</block>
   <block id="cf7d1e6f947add1d22c0cb8e1c785447" category="admonition">ONTAP 9.17.1부터 NAS 프로토콜에 할당된 ONTAP 클러스터의 새로 생성된 SVM에 생성된 볼륨에는 파일 시스템 분석(FSA)이 기본적으로 활성화됩니다. FSA는 볼륨이 생성되는 즉시 자동으로 활성화되어 추가 구성 없이 즉시 분석 기능을 제공합니다. 새 볼륨에서 파일 시스템 분석을 활성화하지 않으려면 다음을 수행해야 합니다. <block ref="7039752bbca47984b2e4af927fccb5a1" category="inline-link-rx"></block> SVM에서.</block>
@@ -49065,4 +49024,53 @@ HTTPS가 활성화된 경우 SSL/TLS와의 올바른 통합을 위해 CA 인증�
   <block id="3ab3208087589b18f117f78f3371aab5" category="paragraph">SAN용 SnapMirror active sync 볼륨에서는 NTFS 보안 스타일이 지원되지 *않습니다*. NAS용 SnapMirror active sync에서는 NTFS 보안 스타일이 지원됩니다.</block>
   <block id="cdd5123d6ca3268516abe291f643c6b8" category="list-text">ONTAP 9.15.1 이전 버전에서는 읽기/쓰기 대상 볼륨(비대칭 액티브-패시브 구성에서 DP 볼륨을 읽기/쓰기 볼륨으로 변환한 볼륨)에서 SnapMirror 액티브 동기화 관계가 지원되지 않습니다. 읽기/쓰기 볼륨을 사용하려면 먼저 볼륨 수준 SnapMirror 관계(비동기 또는 동기)를 생성한 다음 해당 관계를 삭제하여 DP 볼륨으로 변환해야 합니다. 자세한 내용은 <block ref="c0f97ada330f6278b6d1a61111fda732" category="inline-link-macro-rx"></block> 참조하십시오.</block>
   <block id="b03f4cdeadebbc37ebdba65a75801ac5" category="list-text">SAN용 SnapMirror active sync를 사용하는 스토리지 VM은 클라이언트 컴퓨터로 Active Directory에 가입할 수 없습니다.</block>
+  <block id="931090a221075af65460dcae31da66a9" category="list-text">ARP/AI 자동 업데이트는 온프레미스 ONTAP 시스템에서만 지원됩니다.</block>
+  <block id="57e13573114577b3af8a0a24aa24d576" category="section-title">Proxmox VE</block>
+  <block id="e5e3b580b2b854e8b0ad46c83e7d266b" category="paragraph">ONTAP 9.19.1부터 SnapMirror 액티브 싱크는 Proxmox VE를 지원합니다.</block>
+  <block id="304b15c718011445cfb2aaaca766ff31" category="inline-link-macro">SnapMirror 액티브 싱크를 활용한 Proxmox VE 비즈니스 연속성에 대해 알아보세요.</block>
+  <block id="7bb314a4caf62c63d8c4660fb79555de" category="paragraph">Proxmox VE 지원에 대한 자세한 내용은 <block ref="5a261ecd665b1354721088c84ee7f544" category="inline-link-macro-rx"></block>을(를) 참조하십시오.</block>
+  <block id="034ce565f41525d507f8c1acbcfe091f" category="doc">ONTAP CLI 매뉴얼 페이지에 대해 알아보십시오.</block>
+  <block id="5578e77a795cc47274f38991f6959902" category="doc">클러스터 사용자 계정이 ONTAP 서비스 프로세서에 액세스하는 방법</block>
+  <block id="995ab257eff6e4ff2f43ab64c6a0a977" category="doc">ONTAP CLI 명령에 대한 권한 수준</block>
+  <block id="25a71d7809fe842e2586238a400d247e" category="doc">ONTAP AutoSupport OnDemand가 전달 지침을 가져오는 방법</block>
+  <block id="ac79a3627c3af9a5d7e0518a4eedb3b7" category="doc">ONTAP BMC를 사용하여 노드를 원격으로 관리하십시오</block>
+  <block id="a14cc361fbc0af51c601cb6190e42d5c" category="doc">감사 설정을 관리하기 위한 ONTAP 명령</block>
+  <block id="9e6d3892c333b7d91567f37d8f30e6c9" category="doc">SSL 관리를 위한 ONTAP 명령어</block>
+  <block id="247cbb95d12dea787bd004b8df6c232b" category="doc">fields 매개변수가 ONTAP show 명령 출력을 제한하는 방법</block>
+  <block id="cced02d5f91fd8a7da511671ac07e2e9" category="doc">클러스터 관리자를 위한 CLI 명령용 ONTAP 셸</block>
+  <block id="52d6daa8a83b17eabe48b23726d2d332" category="doc">NetApp 지원 사이트에서 ONTAP 라이선스 파일을 다운로드하십시오.</block>
+  <block id="550aa768ae79776463d372954ffad814" category="doc">이벤트 트리거 방식의 ONTAP AutoSupport 메시지에 전송된 파일</block>
+  <block id="85abbde46e88b2afa7abd30cb66ff6aa" category="doc">매주 ONTAP AutoSupport 메시지로 전송되는 파일</block>
+  <block id="683c73f7a9ef8c422c2eabf1acacbaf7" category="doc">ONTAP 상태 알림이 AutoSupport 메시지 및 이벤트를 트리거하는 방법</block>
+  <block id="7c58600ea7f407294edc1b09dd477126" category="doc">사용 가능한 ONTAP 클러스터 상태 모니터</block>
+  <block id="f84105015a47aefb7c5afcd4c0d738fe" category="doc">ONTAP 관리 트래픽을 격리하는 방법에 대해 알아보십시오.</block>
+  <block id="3866c57f668c2a54c9c6c19729f22343" category="doc">ONTAP의 라이선스 유형 및 라이선스 방식</block>
+  <block id="b5c21242dea3999e12a8b35ce471b970" category="doc">ONTAP AutoSupport 메시지에 전송된 로그 파일</block>
+  <block id="7bd1206bbc093307d7bf204f4a60c768" category="doc">ONTAP 클러스터 및 SVM용 배너 텍스트 옵션</block>
+  <block id="2357ef654e23cfa9ca446a1c4e6984ec" category="doc">클러스터 관리자를 위한 ONTAP의 클러스터 시간 관리</block>
+  <block id="e927fcbe038b9ddd22fe62e0d128ee4b" category="doc">ONTAP 클러스터용 노드 코어 덤프 관리</block>
+  <block id="7e87abdacf7d877a979e6e31d3ae8ec5" category="doc">ONTAP 라이센스에 대해 알아보십시오</block>
+  <block id="f18e5f874365080d9f3242bd2112b544" category="doc">ONTAP 클러스터 및 SVM용 오늘의 메시지 설정</block>
+  <block id="297c9ad9d75e829573afa2b89c50456e" category="doc">SP/BMC를 사용한 ONTAP 노드 원격 관리</block>
+  <block id="a1e0ccd5917cdf9a1943d72ac030f69e" category="doc">ONTAP의 SSL 관리</block>
+  <block id="79194109fbb48e2becb0b61ba2d4799d" category="doc">ONTAP의 웹 프로토콜 엔진 관리</block>
+  <block id="b5410c4df02fed1d5e2744f5f31c6d56" category="doc">ONTAP에서 웹 서비스 관리에 대해 알아보십시오.</block>
+  <block id="d4e1c038a26aba9245238d1085bf6fef" category="doc">ONTAP CLI에서 수정 및 삭제 명령을 포함한 확장 쿼리</block>
+  <block id="50208ffd1ae294618c9a741f6d52b181" category="doc">ONTAP이 SP/BMC 펌웨어 업데이트를 관리하는 방법</block>
+  <block id="7a3138c96cc4b603149ce0d53333b3bb" category="doc">ONTAP CLI가 명령 디렉터리를 구성하는 방법</block>
+  <block id="58df19364ead2494429460c6161d96a2" category="doc">ONTAP CLI의 쿼리 연산자</block>
+  <block id="682e1b694a00168b23f1a21703cc5d8b" category="doc">ONTAP CLI에서의 명령 기록 및 재실행</block>
+  <block id="5b88e35a43e86416bb7758702bc06d3e" category="doc">ONTAP과 KMIP 서버 간의 상호 인증에 대해 알아보십시오.</block>
+  <block id="ec416fcba6dd67118a08eaefaaa80e8b" category="doc">ONTAP의 자동 클러스터 및 노드 구성 백업에 대해 알아보십시오.</block>
+  <block id="52e74b7a8d3af2e729b10ea0fbb78d55" category="doc">ONTAP CLI의 위치 매개변수</block>
+  <block id="fd1ca1c518089e6e3e0d654ed2c354ad" category="doc">ONTAP 시스템 상태 경보 대응에 대해 알아보십시오.</block>
+  <block id="f862bbf69c7b531cf0e4e6e32bc8e685" category="doc">ONTAP CLI에서 값을 지정하는 규칙</block>
+  <block id="bf7e1caf17fbc5ebd7ede67f0ee16b51" category="doc">ONTAP 클러스터에서 AutoSupport를 설정합니다.</block>
+  <block id="82880803bb0d118cfc31137e04fac7c0" category="doc">ONTAP SP/BMC가 펌웨어 업데이트를 위해 네트워크 인터페이스를 사용하는 방법</block>
+  <block id="a7938c01bc3a2a8922700711c7c07bec" category="doc">ONTAP SP CLI, SP 콘솔 및 시스템 콘솔 세션 간의 관계</block>
+  <block id="edef5142d96b9e51860b2ef86bb3f6b4" category="doc">ONTAP 볼륨의 스토리지 용량 사용률 보기</block>
+  <block id="44a6cc70fe9235f5388200fe1358bf4c" category="doc">ONTAP의 임계값 기반 SP 센서 판독값 및 상태</block>
+  <block id="37657ce4a51d093c3b02db47c04f6df9" category="doc">ONTAP 웹 서비스 접속 문제 및 해결 방법</block>
+  <block id="555838a6f27190bd97ab720895f9d468" category="doc">ONTAP이 인증서를 사용하여 원격 서버의 신원을 확인하는 방법</block>
+  <block id="392af8af7641a2ce28fe3692e4757a4e" category="doc">ONTAP AutoSupport가 메시지를 보내는 시점 및 위치</block>
 </blocks>
